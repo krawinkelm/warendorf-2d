@@ -4,7 +4,7 @@ Die Karte zeigt den Warendorfer Stadtkern aus Südosten. Ein Klick auf eine numm
 
 ## Karte öffnen
 
-Öffne [Warendorf-Beispiel.html](Warendorf-Beispiel.html) direkt in einem modernen Browser. Die Karte funktioniert offline. Nur für den Aufruf externer Links ist eine Internetverbindung nötig.
+Öffne [index.html](index.html) direkt in einem modernen Browser. Die Karte funktioniert offline. Nur für den Aufruf externer Links ist eine Internetverbindung nötig.
 
 ## Technischer Aufbau
 
